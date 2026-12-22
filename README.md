@@ -31,7 +31,7 @@ assets/
 - **Hero AIDA** : promesse 72 / 120 cm, photo debout, règle de hauteur, preuves rapides.
 - **Quiz « Quel poste est fait pour vous ? »** : 4 questions, sans inscription.
   - Branche **solo** (e-commerce, digital, création de contenu, bureau) → recommandation produit (finition, dimensions, prix) + envoi vers le configurateur ou WhatsApp.
-  - Branche **équipe** (2–10, open space 10+) → cadrage du projet (contexte, nombre de postes, priorité, échéance) → demande de proposition via la modale (message WhatsApp prérempli).
+  - Branche **équipe** (2–10, open space 10+) → cadrage du projet (contexte, nombre de postes, priorité) → demande de proposition via la modale (message WhatsApp prérempli).
 - **Gamme par usage** : 6 cartes photo-first (e-commerce, création de contenu, freelance, digital multi-écrans, particulier/étudiant, équipe/open space). Chaque carte préremplit le configurateur.
 - **Configurateur** : 6 finitions (HDF Noir / Blanc / Clair, Teck & Noir, Mélina & Noir, Teck & Blanc), 2 dimensions (120 × 60, 160 × 70 à +15 000 F), curseur de hauteur 72 → 120 cm avec règle animée, prix en direct, ajout au panier, copie de la configuration.
 - **Ergonomie** : bascule assis (72 cm) / debout (120 cm), photos et textes associés.

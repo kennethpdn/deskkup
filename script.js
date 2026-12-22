@@ -227,12 +227,6 @@
     },
   };
 
-  const TIMING_COPY = {
-    asap: 'Dès que possible',
-    quarter: 'Dans 1 à 3 mois',
-    explore: 'En phase d’exploration',
-  };
-
   const quizState = { step: 0, branch: null, answers: {}, locked: false };
 
   const quizLayout = $('#quiz-layout');
@@ -387,10 +381,9 @@
     const ctx = TEAM_CTX[a.teamContext] || TEAM_CTX.closed;
     const size = SIZE_COPY[a.teamSize] || SIZE_COPY['2–4'];
     const prio = TEAM_PRIORITY[a.teamPriority] || TEAM_PRIORITY.price;
-    const timing = TIMING_COPY[a.timing] || TIMING_COPY.asap;
 
-    const contextSentence = `Projet ${ctx.label} pour ${size.text} — priorité : ${prio.label} — échéance : ${timing}.`;
-    const message = `Bonjour Deskkup, le quiz de votre site m’oriente vers un projet ${ctx.label} (${size.text}), priorité ${prio.label}. Échéance : ${timing}. Je voudrais une proposition chiffrée.`;
+    const contextSentence = `Projet ${ctx.label} pour ${size.text} — priorité : ${prio.label}.`;
+    const message = `Bonjour Deskkup, le quiz de votre site m’oriente vers un projet ${ctx.label} (${size.text}), priorité ${prio.label}. Je voudrais une proposition chiffrée.`;
 
     return `
       <div class="quiz-result">
@@ -403,7 +396,6 @@
             <li>Livraison et installation sur site : montage inclus avec les bureaux complets.</li>
             <li>Fabrication sur mesure possible selon l’espace ; dimensions et finitions adaptées à votre plan.</li>
             <li>Pas de paiement en ligne : proposition chiffrée, puis commande finalisée sur WhatsApp.</li>
-            <li><strong>Échéance :</strong> ${timing}.</li>
           </ul>
           <p class="quiz-result-price">
             <strong>${prio.strong(size.min)}</strong>
