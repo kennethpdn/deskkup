@@ -22,7 +22,7 @@ styles.css            Feuille de style unique (tokens, composants, responsive, a
 script.js             Interactions : quiz 4 questions (solo / équipe), configurateur (bureau + écosystème), panier + WhatsApp, modale projet, ergonomie, FAQ
 assets/
   brand/              Logo sombre, logo clair, favicon (déclinés du logo Deskkup)
-  photos/             Photos d'ambiance Pexels (webp, ~1800 px)
+  photos/             Photos d'ambiance (webp) : Pexels + 4 visuels de setup fournis par Deskkup (hero, création de contenu, ergonomie)
   products/           Visuels studio Deskkup (Teck, Mélina, HDF + écosystème : moniteurs 34″, lampadaire, claviers, desk pad, caisson)
 ```
 
@@ -68,6 +68,7 @@ Statuts et prix repris du catalogue Deskkup (`deskkup.com/catalog`) : en stock =
 ## Contenus à remplacer avant mise en ligne
 
 - **Photos de personnes** : visuels d'ambiance Pexels (voir crédits ci-dessous), utilisés comme placeholders pour le prototype — à remplacer par un shooting Deskkup (équipe, clients, atelier, showroom). Aucune n'est présentée comme un client réel.
+- **Photos de setup (hero, création de contenu, ergonomie)** : quatre visuels fournis par Deskkup (voir tableau dédié) ; originaux HD et droits d'utilisation à confirmer avant mise en ligne.
 - **Témoignages** : volontairement absents (aucun faux avis) ; les preuves affichées sont factuelles.
 - **Visuels produits** : rendus studio existants Deskkup, fond beige d'origine conservé dans le configurateur. Les visuels `monitor-34-hp.png`, `keyboard-lx87-white.png` et `keyboard-lx106-black.png` ont été récupérés depuis `media.deskkup.com` (mêmes sources que le catalogue) ; les autres étaient déjà présents.
 - **Prix, délais, garanties** : repris des pages publiques Deskkup ; le bimoteur 120 kg est annoncé « bientôt disponible » avec précommande par WhatsApp.
@@ -78,17 +79,13 @@ Photos téléchargées depuis Pexels et converties en WebP (licence Pexels, util
 
 | Fichier | ID Pexels |
 | --- | --- |
-| hero.webp | 13741768 |
 | hero-alt.webp | 15356222 |
 | quiz-solo.webp | 27178153 |
 | quiz-team.webp | 8547344 |
 | ecom.webp | 7552726 |
-| creator.webp | 13929350 |
 | freelance.webp | 5076521 |
 | digital.webp | 41717363 |
 | particulier.webp | 6937823 |
-| ergo-seated.webp | 19805876 |
-| ergo-standing.webp | 19805877 |
 | atelier-main.webp | 6790757 |
 | atelier-detail.webp | 23325513 |
 | pros-wide.webp | 9301506 |
@@ -96,6 +93,19 @@ Photos téléchargées depuis Pexels et converties en WebP (licence Pexels, util
 | cta.webp | 10107713 |
 | team-wide.webp | 9301262 |
 | corporate.webp | 8872698 |
+
+### Photos de setup fournies par Deskkup (hors Pexels)
+
+Quatre visuels de setups réels fournis par Deskkup remplacent les anciennes photos Pexels, convertis en WebP (736 × 981 px, qualité 86) :
+
+| Fichier | Emplacement | Contenu |
+| --- | --- | --- |
+| hero.webp | Hero (à droite du titre) | Bureau assis-debout à la maison, grand écran, portable, tablette, éclairage bleu |
+| creator.webp | Carte « Création de contenu » | Écran incurvé, portable, clavier mécanique, lampadaire, lumière chaude |
+| ergo-seated.webp | Ergonomie — « Assis · 72 cm » | Homme assis à son bureau assis-debout (PC tour au sol, mur à lattes) |
+| ergo-standing.webp | Ergonomie — « Debout · 120 cm » | Homme debout devant son bureau, stores à lattes et affiche « Stay Humble » |
+
+Résolution source limitée (736 × 981) : prévoir des originaux plus grands pour un rendu net en écran Retina, et vérifier les droits d'utilisation / crédits avant mise en ligne.
 
 URL source : `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg`.
 
