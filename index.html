@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deskkup — Bureaux assis-debout | Refonte</title>
+  <meta name="description" content="Deskkup fabrique à Cotonou des bureaux assis-debout motorisés en Teck, Mélina et HDF. Trouvez votre poste en 4 questions.">
+  <meta name="theme-color" content="#F1EDE4">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Deskkup — retour en haut">
+        <img src="assets/brand/logo-dark.svg" alt="Deskkup" width="530" height="114">
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#postes">Bureaux</a>
+        <a href="#configurateur">Configurateur</a>
+        <a href="#pros">Pros &amp; projets</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="lang" aria-label="Langue du site"><strong>FR</strong><span aria-hidden="true">/</span><span class="lang-off">EN</span></span>
+        <button class="icon-btn cart-btn" id="cart-open" type="button" aria-label="Ouvrir le panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cart-count" hidden>0</span>
+        </button>
+        <a class="btn btn--ink btn--sm header-cta" href="#quiz">
+          Trouver mon poste
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle icon-btn" id="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-nav" aria-label="Navigation mobile">
+      <a href="#postes"><span>01</span> Bureaux</a>
+      <a href="#configurateur"><span>02</span> Configurateur</a>
+      <a href="#ergonomie"><span>03</span> Ergonomie</a>
+      <a href="#matieres"><span>04</span> Matières</a>
+      <a href="#pros"><span>05</span> Pros &amp; projets</a>
+      <a href="#faq"><span>06</span> FAQ</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="btn btn--ink btn--full" href="#quiz">Trouver mon poste en 4 questions</a>
+      <p>Dès 130 000 F · Livraison et installation à Cotonou</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO — ATTENTION ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Bureaux assis-debout · Cotonou, Bénin</p>
+          <h1 id="hero-title">
+            <span>72 cm pour <em>réfléchir</em>.</span>
+            <span>120 cm pour <em>créer</em>.</span>
+          </h1>
+          <p class="hero-lede">
+            Deskkup fabrique à Cotonou des bureaux assis-debout motorisés en Teck, Mélina et HDF.
+            Pour celles et ceux qui créent, codent, vendent et dirigent — debout comme assis.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn--ink" href="#quiz">
+              Trouver mon poste
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#configurateur">Configurer mon bureau</a>
+          </div>
+          <p class="hero-note">4 questions, 30 secondes — sans inscription.</p>
+          <ul class="hero-trust" aria-label="Points clés">
+            <li>Dès 130 000 F</li>
+            <li>Livré &amp; installé à Cotonou</li>
+            <li>Garantie moteur 12 mois</li>
+          </ul>
+        </div>
+
+        <figure class="hero-media">
+          <img src="assets/photos/hero.webp" alt="Travailleur debout à son bureau, occupé sur son ordinateur dans un espace baigné de lumière naturelle" width="1200" height="1500" fetchpriority="high">
+          <div class="ruler ruler--hero" aria-hidden="true">
+            <span class="ruler-label ruler-label--top">120</span>
+            <span class="ruler-ticks"></span>
+            <span class="ruler-label ruler-label--bottom">72</span>
+            <span class="ruler-marker ruler-marker--hero"></span>
+          </div>
+          <figcaption class="hero-tag">72 cm assis · 120 cm debout</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Spec ticker -->
+    <div class="spec-strip" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Teck</span><span>Mélina</span><span>HDF</span><span>12 finitions</span><span>70–120 kg de charge</span><span>Garantie moteur 12 mois</span><span>Fabriqué à Cotonou</span><span>Livré installé</span>
+        <span>Teck</span><span>Mélina</span><span>HDF</span><span>12 finitions</span><span>70–120 kg de charge</span><span>Garantie moteur 12 mois</span><span>Fabriqué à Cotonou</span><span>Livré installé</span>
+      </div>
+    </div>
+
+    <!-- ============ QUIZ — ATTENTION → INTÉRÊT ============ -->
+    <section class="section quiz-section" id="quiz" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="quiz-layout" id="quiz-layout">
+          <div class="quiz-copy">
+            <p class="section-label"><span>01</span> Votre poste</p>
+            <h2 id="quiz-title">Quel poste est fait <em>pour vous</em> ?</h2>
+            <p class="lede">4 questions, 30 secondes. On vous recommande la bonne configuration — sans inscription.</p>
+
+            <div class="quiz-app">
+              <div class="quiz-topline">
+                <button class="quiz-back" id="quiz-back" type="button" aria-label="Question précédente">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+                  Retour
+                </button>
+                <span class="quiz-count" id="quiz-count">Question 01 / 04</span>
+              </div>
+              <div class="quiz-track" aria-hidden="true"><span id="quiz-bar"></span></div>
+              <div class="quiz-stage" id="quiz-stage" aria-live="polite"></div>
+              <noscript><p>Activez JavaScript pour répondre au quiz et découvrir votre poste.</p></noscript>
+            </div>
+          </div>
+
+          <figure class="quiz-visual" id="quiz-visual">
+            <img id="quiz-visual-img" src="assets/photos/quiz-solo.webp" alt="Créative travaillant sur tablette et ordinateur dans un intérieur lumineux" width="1200" height="900">
+            <span class="quiz-visual-tag" id="quiz-visual-tag">Pour moi · 1 poste</span>
+            <figcaption class="quiz-visual-caption">« À chaque manière de travailler, son poste. »</figcaption>
+          </figure>
+        </div>
+
+        <div class="quiz-result-wrap" id="quiz-result-wrap" hidden></div>
+      </div>
+    </section>
+
+    <!-- ============ PERSONAS — INTÉRÊT ============ -->
+    <section class="section personas" id="postes" aria-labelledby="postes-title">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <p class="section-label"><span>02</span> À chaque travailleur, son poste</p>
+            <h2 id="postes-title">Vous travaillez <em>comme eux.</em></h2>
+          </div>
+          <div class="split-head-side">
+            <p>E-commerçant, freelance, créateur de contenu, développeur, étudiant ou équipe entière : on a pensé le bureau à partir de ce que vous en faites vraiment.</p>
+            <a class="link-arrow" href="#configurateur">Explorer la gamme
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="persona-grid">
+          <!-- E-commerce -->
+          <a class="persona persona--ecom" href="#configurateur" data-preset-finish="hdf-noir" data-preset-dim="160" data-reveal>
+            <div class="persona-media">
+              <img src="assets/photos/ecom.webp" alt="E-commerçante souriante derrière son bureau avec son ordinateur et ses colis" loading="lazy" width="1200" height="800">
+              <span class="persona-chip">E-commerce</span>
+            </div>
+            <div class="persona-body">
+              <h3 class="persona-title">Entre deux commandes, votre bureau ne s’arrête jamais.</h3>
+              <p class="persona-text">160×70 avec support écran : la place pour le laptop, les colis, le téléphone — et la prochaine idée.</p>
+              <div class="persona-foot">
+                <span class="persona-price">HDF Noir 160×70 · Dès 145 000 F</span>
+                <span class="persona-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Créateur de contenu -->
+          <a class="persona persona--creator" href="#configurateur" data-preset-finish="hdf-noir" data-preset-dim="160" data-reveal style="--reveal-delay:80ms">
+            <div class="persona-media">
+              <img src="assets/photos/creator.webp" alt="Créatrice de contenu à son poste, entre micro, ordinateur et caméra" loading="lazy" width="900" height="1200">
+              <span class="persona-chip">Création de contenu</span>
+            </div>
+            <div class="persona-body">
+              <h3 class="persona-title">Vos idées tournent en boucle. Votre bureau doit suivre.</h3>
+              <p class="persona-text">Un poste pour filmer, monter, publier — et se lever quand le rythme s’accélère.</p>
+              <div class="persona-foot">
+                <span class="persona-price">Dès 130 000 F</span>
+                <span class="persona-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Freelance -->
+          <a class="persona persona--freelance" href="#configurateur" data-preset-finish="teck" data-preset-dim="120" data-reveal>
+            <div class="persona-media">
+              <img src="assets/photos/freelance.webp" alt="Freelance debout devant son bureau en marbre, ordinateur ouvert" loading="lazy" width="900" height="1100">
+              <span class="persona-chip">Freelance</span>
+            </div>
+            <div class="persona-body">
+              <h3 class="persona-title">Vos idées méritent mieux qu’une table de cuisine.</h3>
+              <p class="persona-text">Teck massif, 120×60 ou 160×70 : un vrai poste, qui vieillit bien et donne envie de s’y mettre.</p>
+              <div class="persona-foot">
+                <span class="persona-price">Teck &amp; Noir · Dès 160 000 F</span>
+                <span class="persona-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Digital / multi-écrans -->
+          <a class="persona persona--digital" href="#configurateur" data-preset-finish="melina" data-preset-dim="160" data-reveal style="--reveal-delay:80ms">
+            <div class="persona-media">
+              <img src="assets/photos/digital.webp" alt="Développeur concentré devant deux écrans dans un bureau moderne" loading="lazy" width="1200" height="800">
+              <span class="persona-chip">Digital · multi-écrans</span>
+            </div>
+            <div class="persona-body">
+              <h3 class="persona-title">Trois fenêtres ouvertes. Un moteur qui ne bronche pas.</h3>
+              <p class="persona-text">Mélina 160×70 : la chaleur du bois local, un piètement stable et le confort du réglage électrique.</p>
+              <div class="persona-foot">
+                <span class="persona-price">Mélina &amp; Noir · Dès 150 000 F</span>
+                <span class="persona-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Particulier -->
+          <a class="persona persona--particulier" href="#configurateur" data-preset-finish="hdf-noir" data-preset-dim="120" data-reveal style="--reveal-delay:160ms">
+            <div class="persona-media">
+              <img src="assets/photos/particulier.webp" alt="Jeune actif travaillant sur son ordinateur à la maison, dans un intérieur clair" loading="lazy" width="1200" height="800">
+              <span class="persona-chip">Particulier · étudiant</span>
+            </div>
+            <div class="persona-body">
+              <h3 class="persona-title">Commencez simple. Montez en gamme plus tard.</h3>
+              <p class="persona-text">HDF Noir 120×60, monomoteur 70 kg. Le bon premier bureau, sans compromis sur l’essentiel.</p>
+              <div class="persona-foot">
+                <span class="persona-price">HDF Noir 120×60 · Dès 130 000 F</span>
+                <span class="persona-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Équipe / corporate -->
+          <a class="persona-cta" href="#pros" data-reveal>
+            <div class="persona-cta-media">
+              <img src="assets/photos/team-wide.webp" alt="Équipe au travail dans un open space lumineux" loading="lazy" width="1200" height="900">
+            </div>
+            <div class="persona-cta-body">
+              <div>
+                <span class="chip chip--light">Open space &amp; corporate</span>
+                <h3>Vous équipez une équipe&nbsp;?</h3>
+                <p>Bureaux en série, open space complet, mobilier sur mesure : on pense le flux, les câbles, les écrans et l’espace.</p>
+              </div>
+              <span class="btn btn--paper">Parlons de votre projet
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONFIGURATEUR — INTÉRÊT ============ -->
+    <section class="section configurator" id="configurateur" aria-labelledby="config-title">
+      <div class="container">
+        <div class="config-layout">
+          <div class="config-preview" data-reveal>
+            <div class="config-media">
+              <img id="config-image" src="assets/products/desk-hdf-noir-black.png" alt="Bureau assis-debout HDF Noir, piètement noir" width="1024" height="1024">
+              <div class="preview-readout" id="preview-readout">72 cm · Assis</div>
+              <div class="ruler ruler--preview" aria-hidden="true">
+                <span class="ruler-label ruler-label--top">120</span>
+                <span class="ruler-ticks"></span>
+                <span class="ruler-label ruler-label--bottom">72</span>
+                <span class="ruler-marker" id="ruler-marker"></span>
+              </div>
+            </div>
+            <div class="preview-caption">
+              <span id="preview-caption">HDF Noir · 120 × 60 cm</span>
+              <span>Aperçu indicatif</span>
+            </div>
+            <div class="height-control">
+              <label for="config-height">Hauteur du plateau <span id="config-height-value">72 cm</span></label>
+              <input type="range" id="config-height" min="72" max="120" step="1" value="72" aria-describedby="config-height-state">
+              <div class="height-scale" aria-hidden="true"><span>72 · assis</span><span>96</span><span>120 · debout</span></div>
+              <p class="sr-only" id="config-height-state">Position assise</p>
+            </div>
+          </div>
+
+          <div class="config-controls">
+            <p class="section-label section-label--light"><span>03</span> Configurateur</p>
+            <h2 id="config-title">Votre bureau, <em>vos règles.</em></h2>
+            <p class="config-lede">Plateau, finition, dimensions : composez votre configuration, le prix s’affiche en direct.</p>
+
+            <fieldset class="option-group">
+              <legend>Matière &amp; finition</legend>
+              <div class="finish-grid" id="finish-options">
+                <button type="button" class="finish-option" data-finish="hdf-noir" aria-pressed="true">
+                  <img src="assets/products/desk-hdf-noir-black.png" alt="" width="64" height="64">
+                  <span><strong>HDF Noir</strong><small>Noir mat</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-blanc" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-blanc-white.png" alt="" width="64" height="64">
+                  <span><strong>HDF Blanc</strong><small>Blanc mat</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-clair" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-clair-black.png" alt="" width="64" height="64">
+                  <span><strong>HDF Clair</strong><small>Beige crème</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="teck" aria-pressed="false">
+                  <img src="assets/products/desk-teck-black.png" alt="" width="64" height="64">
+                  <span><strong>Teck &amp; Noir</strong><small>Bois massif</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="melina" aria-pressed="false">
+                  <img src="assets/products/desk-melina-black.png" alt="" width="64" height="64">
+                  <span><strong>Mélina &amp; Noir</strong><small>Bois massif</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="teck-blanc" aria-pressed="false">
+                  <img src="assets/products/desk-teck-white.png" alt="" width="64" height="64">
+                  <span><strong>Teck &amp; Blanc</strong><small>Bois massif</small></span>
+                </button>
+              </div>
+            </fieldset>
+
+            <fieldset class="option-group">
+              <legend>Dimensions</legend>
+              <div class="dim-grid" id="dim-options">
+                <button type="button" class="radio-card" data-dim="120" aria-pressed="true">
+                  <strong>120 × 60 cm</strong>
+                  <span>Compact · inclus</span>
+                </button>
+                <button type="button" class="radio-card" data-dim="160" aria-pressed="false">
+                  <strong>160 × 70 cm</strong>
+                  <span>Support écran inclus · +15 000 F</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <fieldset class="option-group">
+              <legend>Motorisation</legend>
+              <div class="motor-list">
+                <div class="motor is-included">
+                  <span><strong>Monomoteur</strong><small>70 kg max · fluide</small></span>
+                  <span class="motor-tag">Inclus</span>
+                </div>
+                <div class="motor motor--soon">
+                  <span><strong>Bimoteur</strong><small>120 kg max · rapide — bientôt disponible</small></span>
+                  <button type="button" class="link-inline" data-open-lead data-lead-context="Je souhaite être prévenu(e) de la disponibilité du bimoteur 120 kg.">Précommande →</button>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="config-total">
+              <div>
+                <span class="total-label">Total</span>
+                <p class="total-note" id="config-note">HDF Noir · 120 × 60 cm · monomoteur inclus</p>
+              </div>
+              <strong class="total-value" id="config-price">130 000 F</strong>
+            </div>
+
+            <div class="config-actions">
+              <button class="btn btn--paper" id="add-to-cart" type="button">
+                Ajouter au panier
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <button class="btn btn--outline-light" id="copy-config" type="button">Copier la configuration</button>
+            </div>
+            <p class="config-note-small">Pas de paiement en ligne. Vous enregistrez votre configuration, on finalise ensemble sur WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ERGONOMIE — DÉSIR ============ -->
+    <section class="section ergo" id="ergonomie" aria-labelledby="ergo-title">
+      <div class="container">
+        <div class="ergo-layout">
+          <div class="ergo-copy" data-reveal>
+            <p class="section-label"><span>04</span> Le geste juste</p>
+            <h2 id="ergo-title">Votre journée monte et descend. <em>Votre bureau aussi.</em></h2>
+            <p class="lede">Le matin, debout pour lancer la machine. L’après-midi, assis pour creuser. Un geste, presque silencieux, de 72 à 120 cm.</p>
+
+            <div class="ergo-toggle" role="group" aria-label="Choisir une position">
+              <button type="button" class="is-active" data-ergo="seated" aria-pressed="true">Assis · 72 cm</button>
+              <button type="button" data-ergo="standing" aria-pressed="false">Debout · 120 cm</button>
+            </div>
+            <p class="ergo-text" id="ergo-text">Le matin, debout pour lancer la machine. L’après-midi, assis pour creuser. Un geste, presque silencieux, de 72 à 120 cm.</p>
+
+            <ul class="ergo-list">
+              <li><span>70 kg</span> Monomoteur fluide, inclus</li>
+              <li><span>120 kg</span> Bimoteur, en précommande</li>
+              <li><span>Mémoire</span> Profils de hauteur mémorisés</li>
+            </ul>
+          </div>
+
+          <figure class="ergo-stage" data-reveal>
+            <img class="ergo-img is-active" id="ergo-img-seated" src="assets/photos/ergo-seated.webp" alt="Développeur assis devant ses deux écrans, en position de travail assise" width="1200" height="800">
+            <img class="ergo-img" id="ergo-img-standing" src="assets/photos/ergo-standing.webp" alt="Le même développeur debout, penché sur son bureau pour travailler" width="1200" height="800" loading="lazy">
+            <div class="ergo-readout" id="ergo-readout" aria-live="polite">72 cm · Assis</div>
+            <div class="ruler ruler--ergo" aria-hidden="true">
+              <span class="ruler-label ruler-label--top">120</span>
+              <span class="ruler-ticks"></span>
+              <span class="ruler-label ruler-label--bottom">72</span>
+              <span class="ruler-marker" id="ergo-marker"></span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MATIÈRES & ATELIER — DÉSIR ============ -->
+    <section class="section materials" id="matieres" aria-labelledby="matieres-title">
+      <div class="container">
+        <div class="materials-layout">
+          <div class="materials-media" data-reveal>
+            <figure class="materials-main">
+              <img src="assets/photos/atelier-main.webp" alt="Artisan en train de travailler le bois dans son atelier" loading="lazy" width="1200" height="1500">
+            </figure>
+            <figure class="materials-detail">
+              <img src="assets/photos/atelier-detail.webp" alt="Détail de mains guidant une défonceuse sur une planche de bois" loading="lazy" width="800" height="800">
+            </figure>
+            <span class="materials-stamp">Atelier · Cotonou</span>
+          </div>
+
+          <div class="materials-copy" data-reveal>
+            <p class="section-label"><span>05</span> Matières &amp; atelier</p>
+            <h2 id="matieres-title">Du bois qui a poussé ici. <em>Façonné ici.</em></h2>
+            <p class="lede">Teck, Mélina ou HDF : chaque plateau est découpé, poncé et fini à votre dimension. Piètement acier stable, moteur silencieux, garantie 12 mois.</p>
+
+            <ul class="material-list">
+              <li>
+                <span class="material-num">01</span>
+                <div><strong>Teck</strong><p>Bois massif local, veinage naturel, piètement noir ou blanc.</p></div>
+                <span class="material-price">Dès 160 000 F</span>
+              </li>
+              <li>
+                <span class="material-num">02</span>
+                <div><strong>Mélina</strong><p>Le grain unique et le teint miel du bois local, chaleureux et durable.</p></div>
+                <span class="material-price">Dès 150 000 F</span>
+              </li>
+              <li>
+                <span class="material-num">03</span>
+                <div><strong>HDF</strong><p>Noir, blanc, clair ou marron — quatre finitions mates, sobres et contemporaines.</p></div>
+                <span class="material-price">Dès 130 000 F</span>
+              </li>
+            </ul>
+
+            <blockquote class="materials-quote">« Chaque plateau est découpé, poncé et fini à la dimension commandée. »</blockquote>
+            <a class="link-arrow" href="#configurateur">Composer mon plateau
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deskkup en chiffres -->
+    <section class="proof-band" aria-label="Deskkup en chiffres">
+      <div class="container">
+        <div class="proof-grid">
+          <div class="proof"><strong>02</strong><span>showrooms au Bénin<br>Sètovi &amp; Oriygnco</span></div>
+          <div class="proof"><strong>4 j</strong><span>ouvrés pour un article<br>en stock</span></div>
+          <div class="proof"><strong>12 mois</strong><span>de garantie<br>sur le moteur</span></div>
+          <div class="proof"><strong>70 · 120 kg</strong><span>de charge selon<br>la motorisation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROS — DÉSIR B2B ============ -->
+    <section class="section pros" id="pros" aria-labelledby="pros-title">
+      <div class="container">
+        <div class="pros-head">
+          <div class="pros-copy" data-reveal>
+            <p class="section-label section-label--light"><span>06</span> Pros &amp; projets</p>
+            <h2 id="pros-title">Vous équipez <em>une équipe ?</em></h2>
+            <p class="lede lede--light">On ne vend pas seulement des bureaux : on pense le flux, les câbles, les écrans et l’espace. Du poste isolé à l’open space complet.</p>
+            <div class="pros-actions">
+              <button class="btn btn--paper" type="button" data-open-lead data-lead-context="Projet d'équipement d'espaces de travail (open space, bureaux en volume ou sur mesure).">
+                Parlons de votre projet
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <a class="link-arrow link-arrow--light" href="https://wa.me/2290198272189" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="pros-photos" data-reveal>
+            <figure class="pros-photo-main">
+              <img src="assets/photos/pros-wide.webp" alt="Équipe échangeant dans un open space lumineux, debout autour des bureaux" loading="lazy" width="1200" height="800">
+            </figure>
+            <figure class="pros-photo-small">
+              <img src="assets/photos/pros-meeting.webp" alt="Collègues réunis autour d'une table de réunion" loading="lazy" width="900" height="700">
+            </figure>
+          </div>
+        </div>
+
+        <div class="pros-services">
+          <article class="service" data-reveal>
+            <span class="service-num">01</span>
+            <h3>Sourcing &amp; importation</h3>
+            <p>Nous vous aidons à sourcer et importer le mobilier et l’équipement dont vous avez besoin, même hors catalogue.</p>
+          </article>
+          <article class="service" data-reveal style="--reveal-delay:70ms">
+            <span class="service-num">02</span>
+            <h3>Fabrication sur mesure</h3>
+            <p>Dimensions, matériaux et finitions adaptés à votre espace et à votre usage.</p>
+          </article>
+          <article class="service" data-reveal style="--reveal-delay:140ms">
+            <span class="service-num">03</span>
+            <h3>Aménagement d’espaces</h3>
+            <p>Bureaux, coworkings et salles de réunion équipés en volume, sur devis.</p>
+          </article>
+        </div>
+
+        <ol class="pros-process" aria-label="Le déroulé d'un projet">
+          <li><span>01</span><strong>Vous nous dites ce qu’il faut</strong><p>Votre besoin, votre espace, vos contraintes et vos délais.</p></li>
+          <li><span>02</span><strong>Nous concevons ou sourçons</strong><p>Proposition chiffrée, options de matériaux et de fournisseurs.</p></li>
+          <li><span>03</span><strong>Nous approvisionnons</strong><p>Fabrication, achat ou importation, avec un suivi à chaque étape.</p></li>
+          <li><span>04</span><strong>Nous livrons et installons</strong><p>Mise en place sur site, selon les conditions de votre localisation.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FAQ — DÉSIR / OBJECTIONS ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-head" data-reveal>
+            <p class="section-label"><span>07</span> Questions</p>
+            <h2 id="faq-title">Avant de <em>vous lancer.</em></h2>
+            <p>Une question sur votre ville, un projet en volume ou une visite du showroom ? On vous répond sur WhatsApp.</p>
+            <a class="link-arrow" href="https://wa.me/2290198272189" target="_blank" rel="noopener">Parler à l’équipe
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <div class="faq-list" data-reveal>
+            <details open>
+              <summary>Comment se passe la commande ?<span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Il n’y a pas de paiement en ligne. Vous enregistrez votre commande ou votre configuration sur le site, puis on finalise ensemble sur WhatsApp : moyen de paiement, délai et livraison. Vous recevez un récapitulatif écrit avant de régler quoi que ce soit.</p></div>
+            </details>
+            <details>
+              <summary>Livrez-vous et installez-vous chez moi ?<span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Nous livrons à Cotonou, Abomey-Calavi, Porto-Novo et dans le reste du Bénin. Le montage est réalisé par notre équipe et inclus avec un bureau complet ; pour la structure motorisée seule, une notice illustrée est fournie. Écrivez-nous avec votre ville pour connaître les conditions exactes.</p></div>
+            </details>
+            <details>
+              <summary>Sous quel délai suis-je livré ?<span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Un article en stock part sous 4 jours ouvrés après paiement. Une commande fournisseur demande environ deux mois et demi. On vous dit toujours lequel des deux cas s’applique avant validation.</p></div>
+            </details>
+            <details>
+              <summary>Quelle garantie s’applique sur le bureau ?<span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Le moteur est garanti 12 mois contre les défauts de fabrication, à compter de la réception. La garantie s’applique tant que la charge maximale est respectée : 70 kg en monomoteur, 120 kg en bimoteur.</p></div>
+            </details>
+            <details>
+              <summary>Travaillez-vous avec les entreprises et les espaces pros ?<span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Oui : bureaux, coworkings et salles de réunion, en volume ou sur devis. Décrivez-nous votre projet et on vous prépare une proposition chiffrée.</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACTION FINALE ============ -->
+    <section class="final" id="contact" aria-labelledby="final-title">
+      <div class="final-grid">
+        <div class="final-copy" data-reveal>
+          <p class="section-label"><span>08</span> À vous de jouer</p>
+          <h2 id="final-title">Quelle sera votre position <em>demain matin ?</em></h2>
+          <p>Répondez à 4 questions, ou parlez-nous directement. On vous répond sur WhatsApp.</p>
+          <div class="final-ctas">
+            <a class="btn btn--ink" href="#quiz">Trouver mon poste
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://wa.me/2290198272189" target="_blank" rel="noopener">Parler à l’équipe</a>
+          </div>
+          <p class="final-note">Dès 130 000 F · Livraison et installation à Cotonou · Garantie moteur 12 mois</p>
+        </div>
+        <figure class="final-media" data-reveal>
+          <img src="assets/photos/cta.webp" alt="Entrepreneur souriant, debout derrière son bureau avec son ordinateur" loading="lazy" width="900" height="1200">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/brand/logo-light.svg" alt="Deskkup" width="530" height="114">
+          <p>Mobilier &amp; équipement de bureau. Des bureaux assis-debout motorisés et tout l’écosystème qui les entoure.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/deskkup/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://web.facebook.com/profile.php?id=61585533765731" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://wa.me/2290198272189" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:help@deskkup.com">E-mail</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Showrooms</h3>
+          <p><strong>Sètovi</strong><br>Près de l’église catholique,<br>Cotonou, Bénin</p>
+          <a href="https://maps.app.goo.gl/mCs1m63RY7wKUnjs9" target="_blank" rel="noopener">Ouvrir dans Google Maps ↗</a>
+          <p><strong>Concept store Oriygnco</strong><br>Arconville, Bénin</p>
+          <a href="https://maps.app.goo.gl/82rx3GvjHdSWvZWH7" target="_blank" rel="noopener">Ouvrir dans Google Maps ↗</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explorer</h3>
+          <a href="#postes">Bureaux</a>
+          <a href="#configurateur">Configurateur</a>
+          <a href="#pros">Pros &amp; projets</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://deskkup.com/catalog" target="_blank" rel="noopener">Catalogue complet ↗</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Deskkup</h3>
+          <a href="https://deskkup.com/benin" target="_blank" rel="noopener">Bénin</a>
+          <a href="https://deskkup.com/tracking" target="_blank" rel="noopener">Suivre ma commande</a>
+          <a href="https://deskkup.com/guides" target="_blank" rel="noopener">Montage</a>
+          <a href="https://deskkup.com/partners" target="_blank" rel="noopener">Devenir partenaire</a>
+          <a href="mailto:help@deskkup.com">help@deskkup.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 DESKKUP SARL</span>
+        <div class="footer-legal">
+          <a href="https://deskkup.com/terms" target="_blank" rel="noopener">CGV</a>
+          <a href="https://deskkup.com/privacy" target="_blank" rel="noopener">Confidentialité</a>
+          <a href="https://deskkup.com/legal" target="_blank" rel="noopener">Mentions légales</a>
+        </div>
+        <span class="footer-proto">Prototype de refonte · visuels d’ambiance Pexels, à remplacer par le shooting Deskkup</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+    <div class="cart-head">
+      <h3 id="cart-title">Votre panier <span id="cart-title-count">(0)</span></h3>
+      <button class="icon-btn" id="cart-close" type="button" aria-label="Fermer le panier">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="cart-body" id="cart-body">
+      <p class="cart-empty">Votre panier est vide. Composez votre bureau dans le configurateur.</p>
+    </div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">0 F</strong></div>
+      <p class="cart-note">Pas de paiement en ligne : on confirme la commande, le paiement et la livraison sur WhatsApp.</p>
+      <a class="btn btn--ink btn--full" id="cart-wa" href="https://wa.me/2290198272189" target="_blank" rel="noopener">
+        Finaliser sur WhatsApp
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="link-btn" id="cart-clear" type="button">Vider le panier</button>
+    </div>
+  </aside>
+
+  <!-- ============ LEAD DIALOG ============ -->
+  <dialog class="modal" id="lead-dialog" aria-labelledby="lead-title">
+    <div class="modal-inner">
+      <button class="modal-close icon-btn" id="lead-close" type="button" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <p class="section-label"><span>Pro</span> Parler à l’équipe</p>
+      <h3 id="lead-title">Parlons de <em>votre projet.</em></h3>
+      <p class="modal-lede" id="lead-context">Quelques infos suffisent pour qu’on vous prépare une proposition utile.</p>
+
+      <form id="lead-form">
+        <label>Nom et prénom
+          <input type="text" name="name" autocomplete="name" required placeholder="Votre nom">
+        </label>
+        <label>Structure / activité
+          <input type="text" name="org" placeholder="Entreprise, freelance, open space…">
+        </label>
+        <label>WhatsApp ou e-mail
+          <input type="text" name="contact" required placeholder="+229 … ou email">
+        </label>
+        <label>Votre besoin
+          <textarea name="message" rows="3" placeholder="Nombre de postes, lieu, délai…"></textarea>
+        </label>
+        <button class="btn btn--ink btn--full" type="submit">
+          Préparer mon message
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p class="form-note">Prototype : le message est préparé pour WhatsApp. Aucun paiement n’est demandé.</p>
+      </form>
+
+      <div class="lead-success" id="lead-success" hidden>
+        <p class="lead-success-title">Votre brief est prêt.</p>
+        <p>On ouvre WhatsApp avec votre message prérempli — il ne reste qu’à l’envoyer.</p>
+        <a class="btn btn--ink btn--full" id="lead-wa-link" href="https://wa.me/2290198272189" target="_blank" rel="noopener">
+          Continuer sur WhatsApp
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="link-btn" id="lead-again" type="button">Modifier mon message</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
