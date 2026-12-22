@@ -41,6 +41,17 @@
     '120': { label: '120 × 60 cm', short: '120 × 60', extra: 0 },
     '160': { label: '160 × 70 cm', short: '160 × 70', extra: 15000 },
   };
+  const ADDONS = {
+    monitor: { title: 'Moniteur incurvé 34″ VA', short: 'Moniteur incurvé 34″', meta: '34″ 3440×1440 · dalle VA 144 Hz · sur commande', price: 200000, image: 'assets/products/monitor-34.png', status: 'Sur commande', group: 'monitor' },
+    'monitor-hp': { title: 'Moniteur incurvé 34″ VA + haut-parleurs', short: 'Moniteur 34″ + haut-parleurs', meta: '34″ 3440×1440 · dalle VA 144 Hz · audio intégré · bientôt', price: 210000, image: 'assets/products/monitor-34-hp.png', status: 'Bientôt', group: 'monitor' },
+    lamp: { title: 'Lampadaire Tripode', short: 'Lampadaire Tripode', meta: 'Trépied bois foncé · abat-jour crème · sur commande', price: 45000, image: 'assets/products/tripod-lamp.png', status: 'Sur commande' },
+    'lx87-green': { title: 'Clavier mécanique LX87 – Forest Green', short: 'Clavier LX87 Forest Green', meta: '87 touches · switches HIFI silencieux · en stock', price: 35000, image: 'assets/products/keyboard-lx87-green.png', status: 'Disponible' },
+    'lx87-white': { title: 'Clavier mécanique LX87 – Cheese White', short: 'Clavier LX87 Cheese White', meta: '87 touches · PBT Cheese White · en stock', price: 35000, image: 'assets/products/keyboard-lx87-white.png', status: 'Disponible' },
+    lx106: { title: 'Clavier mécanique LX106 – Noir', short: 'Clavier LX106 Noir', meta: '106 touches · batterie 8 000 mAh · en stock', price: 40000, image: 'assets/products/keyboard-lx106-black.png', status: 'Disponible' },
+    deskpad: { title: 'Tapis de bureau Desk Pad', short: 'Tapis de bureau Desk Pad', meta: 'Grand format · glisse fluide · en stock', price: 7000, image: 'assets/products/desk-pad.png', status: 'Disponible' },
+    caisson: { title: 'Caisson 3 tiroirs', short: 'Caisson 3 tiroirs', meta: 'Sur roulettes · serrure centralisée · sur commande', price: 40000, image: 'assets/products/caisson.png', status: 'Sur commande' },
+  };
+  Object.entries(ADDONS).forEach(([id, addon]) => { addon.id = id; });
 
   /* =========================================================
      RÉVÉLATION AU SCROLL
@@ -336,11 +347,11 @@
 
     let advice;
     if (dim === '120' && a.priority === 'price') {
-      advice = 'Envie de plus de place ? L’option 160 × 70 cm est à +15 000 F dans le configurateur. Les finitions HDF Blanc et HDF Clair sont au même prix.';
+      advice = 'Envie de plus de place ? L’option 160 × 70 cm est à +15 000 F dans le configurateur. Vous pouvez aussi y ajouter écran incurvé 34″, clavier mécanique, lampadaire, tapis ou caisson.';
     } else if (dim === '160' && a.priority === 'price') {
-      advice = 'Budget plus serré ? Le HDF Noir 120 × 60 démarre à 130 000 F. Les finitions HDF Blanc et HDF Clair sont au même prix.';
+      advice = 'Budget plus serré ? Le HDF Noir 120 × 60 démarre à 130 000 F. Les finitions HDF Blanc et HDF Clair sont au même prix — et le setup (écran, clavier, lumière, rangement) s’ajoute dans le configurateur.';
     } else {
-      advice = 'Dans le configurateur, vous pouvez changer de finition, passer en 160 × 70 cm (+15 000 F) et régler la hauteur.';
+      advice = 'Dans le configurateur, changez de finition, passez en 160 × 70 cm (+15 000 F), réglez la hauteur — et ajoutez écran incurvé 34″, clavier mécanique, lampadaire, tapis ou caisson.';
     }
 
     const message = `Bonjour Deskkup, le quiz de votre site me conseille le ${f.label} en ${d.label} (${fmt(price)}). Je voudrais en savoir plus et connaître le délai.`;
@@ -382,7 +393,7 @@
     const size = SIZE_COPY[a.teamSize] || SIZE_COPY['2–4'];
     const prio = TEAM_PRIORITY[a.teamPriority] || TEAM_PRIORITY.price;
 
-    const contextSentence = `Projet ${ctx.label} pour ${size.text} — priorité : ${prio.label}.`;
+    const contextSentence = `Projet ${ctx.label} pour ${size.text} — priorité : ${prio.label}. Bureaux et setup complet (écrans, claviers, éclairage, rangement) à chiffrer.`;
     const message = `Bonjour Deskkup, le quiz de votre site m’oriente vers un projet ${ctx.label} (${size.text}), priorité ${prio.label}. Je voudrais une proposition chiffrée.`;
 
     return `
@@ -395,6 +406,7 @@
             <li>${prio.line}</li>
             <li>Livraison et installation sur site : montage inclus avec les bureaux complets.</li>
             <li>Fabrication sur mesure possible selon l’espace ; dimensions et finitions adaptées à votre plan.</li>
+            <li>Setup complet possible dans la même proposition : écrans incurvés 34″, éclairage, claviers mécaniques, tapis et caissons.</li>
             <li>Pas de paiement en ligne : proposition chiffrée, puis commande finalisée sur WhatsApp.</li>
           </ul>
           <p class="quiz-result-price">
@@ -466,7 +478,7 @@
   /* =========================================================
      CONFIGURATEUR
      ========================================================= */
-  const config = { finish: 'hdf-noir', dim: '120', height: 72 };
+  const config = { finish: 'hdf-noir', dim: '120', height: 72, addons: new Set() };
 
   const configImage = $('#config-image');
   const previewReadout = $('#preview-readout');
@@ -497,22 +509,34 @@
     if (heightInput) heightInput.setAttribute('aria-valuetext', `${h} centimètres, ${label.toLowerCase()}`);
   }
 
-  function updateConfig() {
+  function configPricing() {
     const f = FINISHES[config.finish];
     const d = DIMS[config.dim];
+    const addonList = Array.from(config.addons).map((id) => ADDONS[id]).filter(Boolean);
+    const deskPrice = f.base + d.extra;
+    const addonTotal = addonList.reduce((sum, a) => sum + a.price, 0);
+    return { f, d, addonList, deskPrice, addonTotal, total: deskPrice + addonTotal };
+  }
+
+  function updateConfig() {
+    const { f, d, addonList, total } = configPricing();
     if (!f || !d) return;
-    const price = f.base + d.extra;
 
     if (configImage) {
       configImage.src = f.image;
       configImage.alt = `Bureau assis-debout ${f.label}`;
     }
     if (previewCaption) previewCaption.textContent = `${f.label} · ${d.short} cm`;
-    if (configPrice) configPrice.innerHTML = `${price.toLocaleString('fr-FR').replace(/[\u202F\u00A0]/g, ' ')} <small>F</small>`;
-    if (configNote) configNote.textContent = `${f.label} · ${d.label} · monomoteur 70 kg inclus`;
+    if (configPrice) configPrice.innerHTML = `${total.toLocaleString('fr-FR').replace(/[\u202F\u00A0]/g, ' ')} <small>F</small>`;
+    if (configNote) {
+      configNote.textContent = addonList.length
+        ? `${f.label} · ${d.label} · + ${addonList.length} option${addonList.length > 1 ? 's' : ''}`
+        : `${f.label} · ${d.label} · monomoteur 70 kg inclus`;
+    }
 
     $$('.finish-option').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.finish === config.finish)));
     $$('.radio-card').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.dim === config.dim)));
+    $$('.addon-option').forEach((b) => b.setAttribute('aria-pressed', String(config.addons.has(b.dataset.addon))));
 
     updateHeightUI();
   }
@@ -532,6 +556,23 @@
   $$('.radio-card').forEach((btn) => {
     btn.addEventListener('click', () => {
       config.dim = btn.dataset.dim;
+      updateConfig();
+    });
+  });
+  $$('.addon-option').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const addon = ADDONS[btn.dataset.addon];
+      if (!addon) return;
+      if (config.addons.has(addon.id)) {
+        config.addons.delete(addon.id);
+      } else {
+        if (addon.group) {
+          Array.from(config.addons).forEach((id) => {
+            if (ADDONS[id] && ADDONS[id].group === addon.group) config.addons.delete(id);
+          });
+        }
+        config.addons.add(addon.id);
+      }
       updateConfig();
     });
   });
@@ -577,9 +618,11 @@
   const copyConfigBtn = $('#copy-config');
   if (copyConfigBtn) {
     copyConfigBtn.addEventListener('click', () => {
-      const f = FINISHES[config.finish];
-      const d = DIMS[config.dim];
-      const text = `Bonjour Deskkup, je suis intéressé(e) par : bureau ${f.label}, ${d.label}, hauteur ${config.height} cm (${heightLabel(config.height).toLowerCase()}). Total affiché : ${fmt(f.base + d.extra + 0)}.`;
+      const { f, d, addonList, total } = configPricing();
+      const addonsText = addonList.length
+        ? ` Options setup : ${addonList.map((a) => `${a.title} (${fmt(a.price)})`).join(', ')}.`
+        : '';
+      const text = `Bonjour Deskkup, je suis intéressé(e) par : bureau ${f.label}, ${d.label}, hauteur ${config.height} cm (${heightLabel(config.height).toLowerCase()}).${addonsText} Total affiché : ${fmt(total)}.`;
       copyText(text)
         .then(() => toast('Configuration copiée — collez-la sur WhatsApp'))
         .catch(() => toast('Copie impossible sur ce navigateur'));
@@ -629,7 +672,7 @@
 
     if (cartBody) {
       if (!cart.length) {
-        cartBody.innerHTML = '<p class="cart-empty">Votre panier est vide. Composez votre bureau dans le configurateur.</p>';
+        cartBody.innerHTML = '<p class="cart-empty">Votre panier est vide. Composez votre bureau et votre setup dans le configurateur, ou ajoutez un accessoire depuis l’écosystème.</p>';
       } else {
         cartBody.innerHTML = cart.map((item) => `
           <div class="cart-item">
@@ -688,30 +731,45 @@
     if (returnFocus && cartOpenBtn) cartOpenBtn.focus({ preventScroll: true });
   }
 
+  function pushCartItem(item) {
+    const existing = cart.find((i) => i.id === item.id);
+    if (existing) existing.qty += 1;
+    else cart.push({ ...item, qty: 1 });
+  }
+
+  function addonCartItem(addon) {
+    return { id: addon.id, title: addon.title, meta: addon.meta, price: addon.price, image: addon.image };
+  }
+
   function addCurrentToCart() {
-    const f = FINISHES[config.finish];
-    const d = DIMS[config.dim];
-    const id = `${config.finish}-${config.dim}`;
-    const existing = cart.find((i) => i.id === id);
-    if (existing) {
-      existing.qty += 1;
-    } else {
-      cart.push({
-        id,
-        title: `Bureau ${f.label} assis-debout`,
-        meta: `${d.label} · monomoteur 70 kg · garantie moteur 12 mois`,
-        price: f.base + d.extra,
-        qty: 1,
-        image: f.image,
-      });
-    }
+    const { f, d, addonList } = configPricing();
+    pushCartItem({
+      id: `${config.finish}-${config.dim}`,
+      title: `Bureau ${f.label} assis-debout`,
+      meta: `${d.label} · monomoteur 70 kg · garantie moteur 12 mois`,
+      price: f.base + d.extra,
+      image: f.image,
+    });
+    addonList.forEach((a) => pushCartItem(addonCartItem(a)));
     saveCart();
     openCart();
-    toast(`${f.label} · ${d.short} cm ajouté au panier`);
+    toast(addonList.length
+      ? `${f.label} + ${addonList.length} option${addonList.length > 1 ? 's' : ''} setup ajoutés au panier`
+      : `${f.label} · ${d.short} cm ajouté au panier`);
   }
 
   const addToCartBtn = $('#add-to-cart');
   if (addToCartBtn) addToCartBtn.addEventListener('click', addCurrentToCart);
+  $$('[data-eco-add]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const addon = ADDONS[btn.dataset.ecoAdd];
+      if (!addon) return;
+      pushCartItem(addonCartItem(addon));
+      saveCart();
+      openCart();
+      toast(`${addon.short} ajouté au panier`);
+    });
+  });
   if (cartOpenBtn) cartOpenBtn.addEventListener('click', openCart);
   if (cartCloseBtn) cartCloseBtn.addEventListener('click', () => closeCart());
   if (overlay) overlay.addEventListener('click', () => closeCart());

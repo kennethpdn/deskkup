@@ -17,13 +17,13 @@ Puis ouvrir <http://127.0.0.1:4173/>.
 ## Structure
 
 ```
-index.html            Page complète (header, hero, quiz, gamme, configurateur, ergonomie, matières, preuves, pros, FAQ, CTA, footer, panier, modale)
+index.html            Page complète (header, hero, quiz, gamme, configurateur, ergonomie, matières, preuves, écosystème, pros, FAQ, CTA, footer, panier, modale)
 styles.css            Feuille de style unique (tokens, composants, responsive, accessibilité)
-script.js             Interactions : quiz 4 questions (solo / équipe), configurateur, panier + WhatsApp, modale projet, ergonomie, FAQ
+script.js             Interactions : quiz 4 questions (solo / équipe), configurateur (bureau + écosystème), panier + WhatsApp, modale projet, ergonomie, FAQ
 assets/
   brand/              Logo sombre, logo clair, favicon (déclinés du logo Deskkup)
   photos/             Photos d'ambiance Pexels (webp, ~1800 px)
-  products/           Visuels studio Deskkup (Teck, Mélina, HDF, accessoires)
+  products/           Visuels studio Deskkup (Teck, Mélina, HDF + écosystème : moniteurs 34″, lampadaire, claviers, desk pad, caisson)
 ```
 
 ## Parcours & fonctionnalités
@@ -33,13 +33,14 @@ assets/
   - Branche **solo** (e-commerce, digital, création de contenu, bureau) → recommandation produit (finition, dimensions, prix) + envoi vers le configurateur ou WhatsApp.
   - Branche **équipe** (2–10, open space 10+) → cadrage du projet (contexte, nombre de postes, priorité) → demande de proposition via la modale (message WhatsApp prérempli).
 - **Gamme par usage** : 6 cartes photo-first (e-commerce, création de contenu, freelance, digital multi-écrans, particulier/étudiant, équipe/open space). Chaque carte préremplit le configurateur.
-- **Configurateur** : 6 finitions (HDF Noir / Blanc / Clair, Teck & Noir, Mélina & Noir, Teck & Blanc), 2 dimensions (120 × 60, 160 × 70 à +15 000 F), curseur de hauteur 72 → 120 cm avec règle animée, prix en direct, ajout au panier, copie de la configuration.
+- **Configurateur** : 6 finitions (HDF Noir / Blanc / Clair, Teck & Noir, Mélina & Noir, Teck & Blanc), 2 dimensions (120 × 60, 160 × 70 à +15 000 F), curseur de hauteur 72 → 120 cm avec règle animée, **options « Complétez votre setup »** (moniteur 34″, moniteur 34″ + HP, lampadaire, 3 claviers, desk pad, caisson — choix exclusif entre les deux moniteurs), prix total en direct, ajout au panier (bureau + options cochées), copie de la configuration.
+- **Écosystème — « Bien plus que des bureaux. Tout votre setup. »** : 8 cartes produits (visuels Deskkup, statut Disponible / Sur commande / Bientôt, prix, description). Articles en stock : ajout direct au panier ; articles sur commande : précommande via la modale projet préremplie ; moniteur + haut-parleurs : alerte disponibilité.
 - **Ergonomie** : bascule assis (72 cm) / debout (120 cm), photos et textes associés.
 - **Matières & atelier** : Teck, Mélina, HDF + visuels d'atelier.
 - **Preuves** : bandeau teck (2 showrooms, 4 jours ouvrés en stock, garantie moteur 12 mois, 70 / 120 kg).
 - **Pros & projets** : 3 services (sourcing & importation, fabrication sur mesure, aménagement d'espaces) + déroulé en 4 étapes + modale de brief.
 - **FAQ**, **CTA final**, **footer** (showrooms Sètovi & Oriygnco, réseaux, liens).
-- **Panier** : tiroir latéral, quantités, total, message de commande WhatsApp prérempli (pas de paiement en ligne).
+- **Panier** : tiroir latéral, quantités, total, message de commande WhatsApp prérempli incluant bureau et accessoires (pas de paiement en ligne), persisté en `localStorage`.
 
 ### Tarifs utilisés dans le prototype
 
@@ -51,11 +52,24 @@ assets/
 
 Teck & Blanc est aligné sur Teck & Noir. Ces montants reflètent les prix publics connus (« dès 130 000 F », « dès 150 000 F », « dès 160 000 F », option 160 × 70 à +15 000 F) ; à valider avec la grille tarifaire complète Deskkup.
 
+| Accessoire (écosystème) | Prix | Statut affiché | Action |
+| --- | --- | --- | --- |
+| Moniteur Incurvé 34″ VA (3440 × 1440, 144 Hz) | 200 000 F | Sur commande | Précommander (modale) |
+| Moniteur Incurvé 34″ VA avec haut-parleurs | 210 000 F | Bientôt | Me prévenir (modale) |
+| Lampadaire Tripode | 45 000 F | Sur commande | Précommander (modale) |
+| Tapis de bureau Desk Pad | 7 000 F | Disponible | Ajouter au panier |
+| Clavier Mécanique LX87 – Forest Green | 35 000 F | Disponible | Ajouter au panier |
+| Clavier Mécanique LX87 – Cheese White | 35 000 F | Disponible | Ajouter au panier |
+| Clavier Mécanique LX106 – Noir | 40 000 F | Disponible | Ajouter au panier |
+| Caisson 3 Tiroirs | 40 000 F | Sur commande | Précommander (modale) |
+
+Statuts et prix repris du catalogue Deskkup (`deskkup.com/catalog`) : en stock = livraison sous 4 jours ouvrés ; sur commande = précommande fournisseur, environ 2,5 mois. À confirmer avec Deskkup (notamment le statut exact du caisson et du lampadaire, et la disponibilité du moniteur avec haut-parleurs).
+
 ## Contenus à remplacer avant mise en ligne
 
 - **Photos de personnes** : visuels d'ambiance Pexels (voir crédits ci-dessous), utilisés comme placeholders pour le prototype — à remplacer par un shooting Deskkup (équipe, clients, atelier, showroom). Aucune n'est présentée comme un client réel.
 - **Témoignages** : volontairement absents (aucun faux avis) ; les preuves affichées sont factuelles.
-- **Visuels produits** : rendus studio existants Deskkup, fond beige d'origine conservé dans le configurateur.
+- **Visuels produits** : rendus studio existants Deskkup, fond beige d'origine conservé dans le configurateur. Les visuels `monitor-34-hp.png`, `keyboard-lx87-white.png` et `keyboard-lx106-black.png` ont été récupérés depuis `media.deskkup.com` (mêmes sources que le catalogue) ; les autres étaient déjà présents.
 - **Prix, délais, garanties** : repris des pages publiques Deskkup ; le bimoteur 120 kg est annoncé « bientôt disponible » avec précommande par WhatsApp.
 
 ## Crédits photos (Pexels)
