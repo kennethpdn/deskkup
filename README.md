@@ -23,7 +23,7 @@ script.js             Interactions : quiz 4 questions (solo / équipe), configur
 assets/
   brand/              Logo sombre, logo clair, favicon (déclinés du logo Deskkup)
   photos/             Photos d'ambiance (webp) : Pexels + 4 visuels de setup fournis par Deskkup (hero, création de contenu, ergonomie)
-  products/           Visuels studio Deskkup (Teck, Mélina, HDF + écosystème : moniteurs 34″, lampadaire, claviers, desk pad, caisson)
+  products/           Visuels studio Deskkup — 12 bureaux (Teck, Mélina, HDF × piétement noir/blanc) + écosystème (moniteurs 34″, lampadaire, 4 claviers, casque, desk pad, caisson)
 ```
 
 ## Parcours & fonctionnalités
@@ -33,8 +33,8 @@ assets/
   - Branche **solo** (e-commerce, digital, création de contenu, bureau) → recommandation produit (finition, dimensions, prix) + envoi vers le configurateur ou WhatsApp.
   - Branche **équipe** (2–10, open space 10+) → cadrage du projet (contexte, nombre de postes, priorité) → demande de proposition via la modale (message WhatsApp prérempli).
 - **Gamme par usage** : 6 cartes photo-first (e-commerce, création de contenu, freelance, digital multi-écrans, particulier/étudiant, équipe/open space). Chaque carte préremplit le configurateur.
-- **Configurateur** : 6 finitions (HDF Noir / Blanc / Clair, Teck & Noir, Mélina & Noir, Teck & Blanc), 2 dimensions (120 × 60, 160 × 70 à +15 000 F), curseur de hauteur 72 → 120 cm avec règle animée, **options « Complétez votre setup »** (moniteur 34″, moniteur 34″ + HP, lampadaire, 3 claviers, desk pad, caisson — choix exclusif entre les deux moniteurs), prix total en direct, ajout au panier (bureau + options cochées), copie de la configuration.
-- **Écosystème — « Bien plus que des bureaux. Tout votre setup. »** : 8 cartes produits (visuels Deskkup, statut Disponible / Sur commande / Bientôt, prix, description). Articles en stock : ajout direct au panier ; articles sur commande : précommande via la modale projet préremplie ; moniteur + haut-parleurs : alerte disponibilité.
+- **Configurateur** : les 12 finitions du catalogue Deskkup (Teck, Mélina, HDF Noir / Blanc / Clair / Marron × piétement noir ou blanc), 2 dimensions (120 × 60, 160 × 70 à +15 000 F), curseur de hauteur 72 → 120 cm avec règle animée, **options « Complétez votre setup »** (moniteur 34″, moniteur 34″ + HP, lampadaire, 4 claviers LX87/LX106, casque LDON R5, desk pad, caisson — choix exclusif entre les deux moniteurs), prix total en direct, ajout au panier (bureau + options cochées), copie de la configuration.
+- **Écosystème — « Bien plus que des bureaux. Tout votre setup. »** : les 10 accessoires du catalogue (visuels studio Deskkup, statut Disponible / Sur commande / Bientôt, prix, description). Articles en stock : ajout direct au panier ; articles sur commande : précommande via la modale projet préremplie ; moniteur + haut-parleurs : alerte disponibilité.
 - **Ergonomie** : bascule assis (72 cm) / debout (120 cm), photos et textes associés.
 - **Matières & atelier** : Teck, Mélina, HDF + visuels d'atelier.
 - **Preuves** : bandeau teck (2 showrooms, 4 jours ouvrés en stock, garantie moteur 12 mois, 70 / 120 kg).
@@ -46,11 +46,11 @@ assets/
 
 | Finition | 120 × 60 cm | 160 × 70 cm (+15 000 F) |
 | --- | --- | --- |
-| HDF Noir / Blanc / Clair | 130 000 F | 145 000 F |
-| Mélina & Noir | 150 000 F | 165 000 F |
-| Teck & Noir | 160 000 F | 175 000 F |
+| HDF Noir & Noir / Noir & Blanc / Blanc & Noir / Blanc & Blanc / Clair & Noir / Clair & Blanc / Marron & Noir / Marron & Blanc | 130 000 F | 145 000 F |
+| Mélina & Noir / Mélina & Blanc | 150 000 F | 165 000 F |
+| Teck & Noir / Teck & Blanc | 160 000 F | 175 000 F |
 
-Teck & Blanc est aligné sur Teck & Noir. Ces montants reflètent les prix publics connus (« dès 130 000 F », « dès 150 000 F », « dès 160 000 F », option 160 × 70 à +15 000 F) ; à valider avec la grille tarifaire complète Deskkup.
+Les 12 finitions reprennent les 12 bureaux du catalogue Deskkup (`deskkup.com/catalog`) avec leurs prix de départ (130 000, 150 000, 160 000 F) ; l'option 160 × 70 à +15 000 F et le supplément éventuel par finition restent à valider avec la grille tarifaire complète Deskkup.
 
 | Accessoire (écosystème) | Prix | Statut affiché | Action |
 | --- | --- | --- | --- |
@@ -61,6 +61,8 @@ Teck & Blanc est aligné sur Teck & Noir. Ces montants reflètent les prix publi
 | Clavier Mécanique LX87 – Forest Green | 35 000 F | Disponible | Ajouter au panier |
 | Clavier Mécanique LX87 – Cheese White | 35 000 F | Disponible | Ajouter au panier |
 | Clavier Mécanique LX106 – Noir | 40 000 F | Disponible | Ajouter au panier |
+| Clavier Mécanique LX106 – Blanc | 40 000 F | Disponible | Ajouter au panier |
+| Casque Sans Fil LDON R5 | 30 000 F | Disponible | Ajouter au panier |
 | Caisson 3 Tiroirs | 40 000 F | Sur commande | Précommander (modale) |
 
 Statuts et prix repris du catalogue Deskkup (`deskkup.com/catalog`) : en stock = livraison sous 4 jours ouvrés ; sur commande = précommande fournisseur, environ 2,5 mois. À confirmer avec Deskkup (notamment le statut exact du caisson et du lampadaire, et la disponibilité du moniteur avec haut-parleurs).
@@ -70,7 +72,7 @@ Statuts et prix repris du catalogue Deskkup (`deskkup.com/catalog`) : en stock =
 - **Photos de personnes** : visuels d'ambiance Pexels (voir crédits ci-dessous), utilisés comme placeholders pour le prototype — à remplacer par un shooting Deskkup (équipe, clients, atelier, showroom). Aucune n'est présentée comme un client réel.
 - **Photos de setup (hero, création de contenu, ergonomie)** : quatre visuels fournis par Deskkup (voir tableau dédié) ; originaux HD et droits d'utilisation à confirmer avant mise en ligne.
 - **Témoignages** : volontairement absents (aucun faux avis) ; les preuves affichées sont factuelles.
-- **Visuels produits** : rendus studio existants Deskkup, fond beige d'origine conservé dans le configurateur. Les visuels `monitor-34-hp.png`, `keyboard-lx87-white.png` et `keyboard-lx106-black.png` ont été récupérés depuis `media.deskkup.com` (mêmes sources que le catalogue) ; les autres étaient déjà présents.
+- **Visuels produits** : rendus studio existants Deskkup, fond beige d'origine conservé dans le configurateur. Les visuels `monitor-34-hp.png`, `keyboard-lx87-white.png`, `keyboard-lx106-black.png`, `keyboard-lx106-white.png`, `headset-ldon-r5.png` et les visuels des finitions Mélina & Blanc, HDF Noir & Blanc, HDF Blanc & Noir, HDF Clair & Blanc, HDF Marron & Noir / Blanc ont été récupérés depuis `media.deskkup.com` (mêmes sources que le catalogue) ; les autres étaient déjà présents.
 - **Prix, délais, garanties** : repris des pages publiques Deskkup ; le bimoteur 120 kg est annoncé « bientôt disponible » avec précommande par WhatsApp.
 
 ## Crédits photos (Pexels)

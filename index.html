@@ -167,7 +167,7 @@
 
         <div class="persona-grid">
           <!-- E-commerce -->
-          <a class="persona persona--ecom" href="#configurateur" data-preset-finish="hdf-noir" data-preset-dim="160" data-reveal>
+          <a class="persona persona--ecom" href="#configurateur" data-preset-finish="hdf-noir-black" data-preset-dim="160" data-reveal>
             <div class="persona-media">
               <img src="assets/photos/ecom.webp" alt="E-commerçante souriante derrière son bureau avec son ordinateur et ses colis" loading="lazy" width="1200" height="800">
               <span class="persona-chip">E-commerce</span>
@@ -183,7 +183,7 @@
           </a>
 
           <!-- Créateur de contenu -->
-          <a class="persona persona--creator" href="#configurateur" data-preset-finish="hdf-noir" data-preset-dim="160" data-reveal style="--reveal-delay:80ms">
+          <a class="persona persona--creator" href="#configurateur" data-preset-finish="hdf-noir-black" data-preset-dim="160" data-reveal style="--reveal-delay:80ms">
             <div class="persona-media">
               <img src="assets/photos/creator.webp" alt="Poste de création chaleureux : écran incurvé, ordinateur portable, clavier mécanique et lampadaire allumé" loading="lazy" width="736" height="981">
               <span class="persona-chip">Création de contenu</span>
@@ -199,7 +199,7 @@
           </a>
 
           <!-- Freelance -->
-          <a class="persona persona--freelance" href="#configurateur" data-preset-finish="teck" data-preset-dim="120" data-reveal>
+          <a class="persona persona--freelance" href="#configurateur" data-preset-finish="teck-black" data-preset-dim="120" data-reveal>
             <div class="persona-media">
               <img src="assets/photos/freelance.webp" alt="Freelance debout devant son bureau en marbre, ordinateur ouvert" loading="lazy" width="900" height="1100">
               <span class="persona-chip">Freelance</span>
@@ -215,7 +215,7 @@
           </a>
 
           <!-- Digital / multi-écrans -->
-          <a class="persona persona--digital" href="#configurateur" data-preset-finish="melina" data-preset-dim="160" data-reveal style="--reveal-delay:80ms">
+          <a class="persona persona--digital" href="#configurateur" data-preset-finish="melina-black" data-preset-dim="160" data-reveal style="--reveal-delay:80ms">
             <div class="persona-media">
               <img src="assets/photos/digital.webp" alt="Développeur concentré devant deux écrans dans un bureau moderne" loading="lazy" width="1200" height="800">
               <span class="persona-chip">Digital · multi-écrans</span>
@@ -231,7 +231,7 @@
           </a>
 
           <!-- Particulier -->
-          <a class="persona persona--particulier" href="#configurateur" data-preset-finish="hdf-noir" data-preset-dim="120" data-reveal style="--reveal-delay:160ms">
+          <a class="persona persona--particulier" href="#configurateur" data-preset-finish="hdf-noir-black" data-preset-dim="120" data-reveal style="--reveal-delay:160ms">
             <div class="persona-media">
               <img src="assets/photos/particulier.webp" alt="Jeune actif travaillant sur son ordinateur à la maison, dans un intérieur clair" loading="lazy" width="1200" height="800">
               <span class="persona-chip">Particulier · étudiant</span>
@@ -301,29 +301,53 @@
             <fieldset class="option-group">
               <legend>Matière &amp; finition</legend>
               <div class="finish-grid" id="finish-options">
-                <button type="button" class="finish-option" data-finish="hdf-noir" aria-pressed="true">
-                  <img src="assets/products/desk-hdf-noir-black.png" alt="" width="64" height="64">
-                  <span><strong>HDF Noir</strong><small>Noir mat</small></span>
-                </button>
-                <button type="button" class="finish-option" data-finish="hdf-blanc" aria-pressed="false">
-                  <img src="assets/products/desk-hdf-blanc-white.png" alt="" width="64" height="64">
-                  <span><strong>HDF Blanc</strong><small>Blanc mat</small></span>
-                </button>
-                <button type="button" class="finish-option" data-finish="hdf-clair" aria-pressed="false">
-                  <img src="assets/products/desk-hdf-clair-black.png" alt="" width="64" height="64">
-                  <span><strong>HDF Clair</strong><small>Beige crème</small></span>
-                </button>
-                <button type="button" class="finish-option" data-finish="teck" aria-pressed="false">
+                <button type="button" class="finish-option" data-finish="teck-black" aria-pressed="false">
                   <img src="assets/products/desk-teck-black.png" alt="" width="64" height="64">
-                  <span><strong>Teck &amp; Noir</strong><small>Bois massif</small></span>
+                  <span><strong>Teck &amp; Noir</strong><small>Bois massif · noir</small></span>
                 </button>
-                <button type="button" class="finish-option" data-finish="melina" aria-pressed="false">
-                  <img src="assets/products/desk-melina-black.png" alt="" width="64" height="64">
-                  <span><strong>Mélina &amp; Noir</strong><small>Bois massif</small></span>
-                </button>
-                <button type="button" class="finish-option" data-finish="teck-blanc" aria-pressed="false">
+                <button type="button" class="finish-option" data-finish="teck-white" aria-pressed="false">
                   <img src="assets/products/desk-teck-white.png" alt="" width="64" height="64">
-                  <span><strong>Teck &amp; Blanc</strong><small>Bois massif</small></span>
+                  <span><strong>Teck &amp; Blanc</strong><small>Bois massif · blanc</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="melina-black" aria-pressed="false">
+                  <img src="assets/products/desk-melina-black.png" alt="" width="64" height="64">
+                  <span><strong>Mélina &amp; Noir</strong><small>Bois massif · noir</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="melina-white" aria-pressed="false">
+                  <img src="assets/products/desk-melina-white.png" alt="" width="64" height="64">
+                  <span><strong>Mélina &amp; Blanc</strong><small>Bois massif · blanc</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-noir-black" aria-pressed="true">
+                  <img src="assets/products/desk-hdf-noir-black.png" alt="" width="64" height="64">
+                  <span><strong>HDF Noir &amp; Noir</strong><small>Noir mat · noir</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-noir-white" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-noir-white.png" alt="" width="64" height="64">
+                  <span><strong>HDF Noir &amp; Blanc</strong><small>Noir mat · blanc</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-blanc-black" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-blanc-black.png" alt="" width="64" height="64">
+                  <span><strong>HDF Blanc &amp; Noir</strong><small>Blanc mat · noir</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-blanc-white" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-blanc-white.png" alt="" width="64" height="64">
+                  <span><strong>HDF Blanc &amp; Blanc</strong><small>Blanc mat · blanc</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-clair-black" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-clair-black.png" alt="" width="64" height="64">
+                  <span><strong>HDF Clair &amp; Noir</strong><small>Beige crème · noir</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-clair-white" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-clair-white.png" alt="" width="64" height="64">
+                  <span><strong>HDF Clair &amp; Blanc</strong><small>Beige crème · blanc</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-marron-black" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-marron-black.png" alt="" width="64" height="64">
+                  <span><strong>HDF Marron &amp; Noir</strong><small>Chocolat · noir</small></span>
+                </button>
+                <button type="button" class="finish-option" data-finish="hdf-marron-white" aria-pressed="false">
+                  <img src="assets/products/desk-hdf-marron-white.png" alt="" width="64" height="64">
+                  <span><strong>HDF Marron &amp; Blanc</strong><small>Chocolat · blanc</small></span>
                 </button>
               </div>
             </fieldset>
@@ -382,6 +406,14 @@
                 <button type="button" class="addon-option" data-addon="lx106" aria-pressed="false">
                   <img src="assets/products/keyboard-lx106-black.png" alt="" width="36" height="36">
                   <span><strong>Clavier LX106 Noir</strong><small>En stock · 40 000 F</small></span>
+                </button>
+                <button type="button" class="addon-option" data-addon="lx106-white" aria-pressed="false">
+                  <img src="assets/products/keyboard-lx106-white.png" alt="" width="36" height="36">
+                  <span><strong>Clavier LX106 Blanc</strong><small>En stock · 40 000 F</small></span>
+                </button>
+                <button type="button" class="addon-option" data-addon="headset" aria-pressed="false">
+                  <img src="assets/products/headset-ldon-r5.png" alt="" width="36" height="36">
+                  <span><strong>Casque LDON R5</strong><small>En stock · 30 000 F</small></span>
                 </button>
                 <button type="button" class="addon-option" data-addon="deskpad" aria-pressed="false">
                   <img src="assets/products/desk-pad.png" alt="" width="36" height="36">
@@ -519,7 +551,7 @@
             <h2 id="eco-title">Bien plus que des bureaux. <em>Tout votre setup.</em></h2>
           </div>
           <div class="split-head-side" data-reveal>
-            <p>Un poste qui vous ressemble ne s’arrête pas au plateau : écran incurvé 34″, éclairage, clavier mécanique, tapis et rangement. Deskkup vend aussi tout l’écosystème — en stock ou sur commande.</p>
+            <p>Un poste qui vous ressemble ne s’arrête pas au plateau : écran incurvé 34″, éclairage, clavier mécanique et casque, tapis et rangement. Deskkup vend aussi tout l’écosystème — en stock ou sur commande.</p>
             <a class="link-arrow" href="https://deskkup.com/catalog" target="_blank" rel="noopener">Voir le catalogue complet
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
@@ -667,6 +699,46 @@
             </div>
           </article>
 
+          <!-- LX106 Blanc -->
+          <article class="eco-card" data-reveal style="--reveal-delay:210ms">
+            <figure class="eco-media">
+              <img src="assets/products/keyboard-lx106-white.png" alt="Clavier mécanique LX106 Blanc, format complet 106 touches" width="1024" height="1024" loading="lazy">
+              <span class="eco-tag">Périphériques</span>
+            </figure>
+            <div class="eco-body">
+              <h3>Clavier Mécanique LX106 – Blanc</h3>
+              <p>Édition blanche épurée du 106 touches : touches PBT bicolores, batterie 8 000 mAh et switches HIFI.</p>
+              <div class="eco-meta">
+                <span class="eco-status">Disponible</span>
+                <strong class="eco-price">40 000 F</strong>
+              </div>
+              <button class="eco-action" type="button" data-eco-add="lx106-white">
+                Ajouter au panier
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Casque LDON R5 -->
+          <article class="eco-card" data-reveal>
+            <figure class="eco-media">
+              <img src="assets/products/headset-ldon-r5.png" alt="Casque sans fil LDON R5 noir à micro détachable et anneau lumineux RGB" width="1024" height="1024" loading="lazy">
+              <span class="eco-tag">Périphériques</span>
+            </figure>
+            <div class="eco-body">
+              <h3>Casque Sans Fil LDON R5</h3>
+              <p>Audio immersif 40 mm, micro détachable à réduction de bruit, 2.4G, Bluetooth 5.3 et 40 h d’autonomie.</p>
+              <div class="eco-meta">
+                <span class="eco-status">Disponible</span>
+                <strong class="eco-price">30 000 F</strong>
+              </div>
+              <button class="eco-action" type="button" data-eco-add="headset">
+                Ajouter au panier
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
           <!-- Caisson -->
           <article class="eco-card" data-reveal style="--reveal-delay:210ms">
             <figure class="eco-media">
@@ -766,7 +838,7 @@
             </details>
             <details>
               <summary>Puis-je commander l’écran, le clavier ou l’éclairage avec mon bureau ?<span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-answer"><p>Oui. Deskkup vend aussi tout l’écosystème : moniteurs incurvés 34″, lampadaire tripode, claviers mécaniques LX87 et LX106, tapis de bureau et caisson. Les articles en stock partent sous 4 jours ouvrés ; les articles sur commande (écran 34″, lampadaire, caisson) sont précommandés et arrivent en environ 2,5 mois. Le moniteur 34″ avec haut-parleurs est annoncé « bientôt » : on peut vous prévenir dès sa disponibilité. Tout se regroupe dans le configurateur ou le panier.</p></div>
+              <div class="faq-answer"><p>Oui. Deskkup vend aussi tout l’écosystème : moniteurs incurvés 34″, lampadaire tripode, claviers mécaniques LX87 et LX106 (noir ou blanc), casque sans fil LDON R5, tapis de bureau et caisson. Les articles en stock partent sous 4 jours ouvrés ; les articles sur commande (écran 34″, lampadaire, caisson) sont précommandés et arrivent en environ 2,5 mois. Le moniteur 34″ avec haut-parleurs est annoncé « bientôt » : on peut vous prévenir dès sa disponibilité. Tout se regroupe dans le configurateur ou le panier.</p></div>
             </details>
             <details>
               <summary>Livrez-vous et installez-vous chez moi ?<span class="faq-icon" aria-hidden="true"></span></summary>

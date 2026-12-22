@@ -29,13 +29,20 @@
   }
 
   /* ---------- Catalogue ---------- */
+  /* 12 finitions = les 12 bureaux du catalogue Deskkup (plateau × couleur de piétement) */
   const FINISHES = {
-    'hdf-noir': { label: 'HDF Noir', base: 130000, image: 'assets/products/desk-hdf-noir-black.png' },
-    'hdf-blanc': { label: 'HDF Blanc', base: 130000, image: 'assets/products/desk-hdf-blanc-white.png' },
-    'hdf-clair': { label: 'HDF Clair', base: 130000, image: 'assets/products/desk-hdf-clair-black.png' },
-    teck: { label: 'Teck & Noir', base: 160000, image: 'assets/products/desk-teck-black.png' },
-    melina: { label: 'Mélina & Noir', base: 150000, image: 'assets/products/desk-melina-black.png' },
-    'teck-blanc': { label: 'Teck & Blanc', base: 160000, image: 'assets/products/desk-teck-white.png' },
+    'teck-black': { label: 'Teck & Noir', base: 160000, image: 'assets/products/desk-teck-black.png', sub: 'Bois massif · piétement noir' },
+    'teck-white': { label: 'Teck & Blanc', base: 160000, image: 'assets/products/desk-teck-white.png', sub: 'Bois massif · piétement blanc' },
+    'melina-black': { label: 'Mélina & Noir', base: 150000, image: 'assets/products/desk-melina-black.png', sub: 'Bois massif · piétement noir' },
+    'melina-white': { label: 'Mélina & Blanc', base: 150000, image: 'assets/products/desk-melina-white.png', sub: 'Bois massif · piétement blanc' },
+    'hdf-noir-black': { label: 'HDF Noir & Noir', base: 130000, image: 'assets/products/desk-hdf-noir-black.png', sub: 'Noir mat · piétement noir' },
+    'hdf-noir-white': { label: 'HDF Noir & Blanc', base: 130000, image: 'assets/products/desk-hdf-noir-white.png', sub: 'Noir mat · piétement blanc' },
+    'hdf-blanc-black': { label: 'HDF Blanc & Noir', base: 130000, image: 'assets/products/desk-hdf-blanc-black.png', sub: 'Blanc mat · piétement noir' },
+    'hdf-blanc-white': { label: 'HDF Blanc & Blanc', base: 130000, image: 'assets/products/desk-hdf-blanc-white.png', sub: 'Blanc mat · piétement blanc' },
+    'hdf-clair-black': { label: 'HDF Clair & Noir', base: 130000, image: 'assets/products/desk-hdf-clair-black.png', sub: 'Beige crème · piétement noir' },
+    'hdf-clair-white': { label: 'HDF Clair & Blanc', base: 130000, image: 'assets/products/desk-hdf-clair-white.png', sub: 'Beige crème · piétement blanc' },
+    'hdf-marron-black': { label: 'HDF Marron & Noir', base: 130000, image: 'assets/products/desk-hdf-marron-black.png', sub: 'Chocolat · piétement noir' },
+    'hdf-marron-white': { label: 'HDF Marron & Blanc', base: 130000, image: 'assets/products/desk-hdf-marron-white.png', sub: 'Chocolat · piétement blanc' },
   };
   const DIMS = {
     '120': { label: '120 × 60 cm', short: '120 × 60', extra: 0 },
@@ -48,6 +55,8 @@
     'lx87-green': { title: 'Clavier mécanique LX87 – Forest Green', short: 'Clavier LX87 Forest Green', meta: '87 touches · switches HIFI silencieux · en stock', price: 35000, image: 'assets/products/keyboard-lx87-green.png', status: 'Disponible' },
     'lx87-white': { title: 'Clavier mécanique LX87 – Cheese White', short: 'Clavier LX87 Cheese White', meta: '87 touches · PBT Cheese White · en stock', price: 35000, image: 'assets/products/keyboard-lx87-white.png', status: 'Disponible' },
     lx106: { title: 'Clavier mécanique LX106 – Noir', short: 'Clavier LX106 Noir', meta: '106 touches · batterie 8 000 mAh · en stock', price: 40000, image: 'assets/products/keyboard-lx106-black.png', status: 'Disponible' },
+    'lx106-white': { title: 'Clavier mécanique LX106 – Blanc', short: 'Clavier LX106 Blanc', meta: '106 touches · touches PBT bicolores · en stock', price: 40000, image: 'assets/products/keyboard-lx106-white.png', status: 'Disponible' },
+    headset: { title: 'Casque sans fil LDON R5', short: 'Casque LDON R5', meta: 'Audio 40 mm · micro détachable · en stock', price: 30000, image: 'assets/products/headset-ldon-r5.png', status: 'Disponible' },
     deskpad: { title: 'Tapis de bureau Desk Pad', short: 'Tapis de bureau Desk Pad', meta: 'Grand format · glisse fluide · en stock', price: 7000, image: 'assets/products/desk-pad.png', status: 'Disponible' },
     caisson: { title: 'Caisson 3 tiroirs', short: 'Caisson 3 tiroirs', meta: 'Sur roulettes · serrure centralisée · sur commande', price: 40000, image: 'assets/products/caisson.png', status: 'Sur commande' },
   };
@@ -182,9 +191,9 @@
   };
 
   const MATERIAL_LINE = {
-    'hdf-noir': 'HDF Noir : finition mate, piètement acier noir — sobre et facile à accorder.',
-    teck: 'Teck massif : veinage unique, piètement acier noir, il se patine avec le temps.',
-    melina: 'Mélina : bois local teinté miel, piètement acier noir — chaleureux et robuste.',
+    'hdf-noir-black': 'HDF Noir & Noir : finition mate, piètement acier noir — sobre et facile à accorder.',
+    'teck-black': 'Teck & Noir : bois massif, veinage unique, piètement acier noir — il se patine avec le temps.',
+    'melina-black': 'Mélina & Noir : bois local teinté miel, piètement acier noir — chaleureux et robuste.',
   };
 
   const TEAM_CTX = {
@@ -220,9 +229,9 @@
   const TEAM_PRIORITY = {
     price: {
       label: 'Budget par poste',
-      line: 'Bureaux recommandés : HDF Noir, Blanc ou Clair — dès 130 000 F par poste en 120 × 60 cm.',
+      line: 'Bureaux recommandés : gamme HDF (Noir, Blanc, Clair ou Marron, piétement noir ou blanc) — dès 130 000 F par poste en 120 × 60 cm.',
       strong: (min) => `Dès ${fmt(min * 130000)}`,
-      note: (min) => `${min} postes × 130 000 F (HDF Noir 120 × 60)`,
+      note: (min) => `${min} postes × 130 000 F (HDF Noir & Noir 120 × 60)`,
     },
     wood: {
       label: 'Bois massif local',
@@ -331,9 +340,9 @@
     const a = quizState.answers;
     const usage = USAGE_COPY[a.usage] || USAGE_COPY.bureau;
     const dim = a.current === 'starter' ? '120' : '160';
-    let finish = 'hdf-noir';
-    if (a.priority === 'wood') finish = 'teck';
-    if (a.priority === 'power') finish = 'melina';
+    let finish = 'hdf-noir-black';
+    if (a.priority === 'wood') finish = 'teck-black';
+    if (a.priority === 'power') finish = 'melina-black';
 
     const f = FINISHES[finish];
     const d = DIMS[dim];
@@ -347,9 +356,9 @@
 
     let advice;
     if (dim === '120' && a.priority === 'price') {
-      advice = 'Envie de plus de place ? L’option 160 × 70 cm est à +15 000 F dans le configurateur. Vous pouvez aussi y ajouter écran incurvé 34″, clavier mécanique, lampadaire, tapis ou caisson.';
+      advice = 'Envie de plus de place ? L’option 160 × 70 cm est à +15 000 F dans le configurateur. Toutes les finitions HDF (Blanc, Clair, Marron, piétement noir ou blanc) sont au même prix. Vous pouvez aussi y ajouter écran incurvé 34″, clavier mécanique, lampadaire, tapis ou caisson.';
     } else if (dim === '160' && a.priority === 'price') {
-      advice = 'Budget plus serré ? Le HDF Noir 120 × 60 démarre à 130 000 F. Les finitions HDF Blanc et HDF Clair sont au même prix — et le setup (écran, clavier, lumière, rangement) s’ajoute dans le configurateur.';
+      advice = 'Budget plus serré ? Le HDF Noir & Noir 120 × 60 démarre à 130 000 F. Toutes les finitions HDF (Blanc, Clair, Marron, piétement noir ou blanc) sont au même prix — et le setup (écran, clavier, lumière, rangement) s’ajoute dans le configurateur.';
     } else {
       advice = 'Dans le configurateur, changez de finition, passez en 160 × 70 cm (+15 000 F), réglez la hauteur — et ajoutez écran incurvé 34″, clavier mécanique, lampadaire, tapis ou caisson.';
     }
@@ -406,7 +415,7 @@
             <li>${prio.line}</li>
             <li>Livraison et installation sur site : montage inclus avec les bureaux complets.</li>
             <li>Fabrication sur mesure possible selon l’espace ; dimensions et finitions adaptées à votre plan.</li>
-            <li>Setup complet possible dans la même proposition : écrans incurvés 34″, éclairage, claviers mécaniques, tapis et caissons.</li>
+            <li>Setup complet possible dans la même proposition : écrans incurvés 34″, éclairage, claviers mécaniques, casque, tapis et caissons.</li>
             <li>Pas de paiement en ligne : proposition chiffrée, puis commande finalisée sur WhatsApp.</li>
           </ul>
           <p class="quiz-result-price">
@@ -478,7 +487,7 @@
   /* =========================================================
      CONFIGURATEUR
      ========================================================= */
-  const config = { finish: 'hdf-noir', dim: '120', height: 72, addons: new Set() };
+  const config = { finish: 'hdf-noir-black', dim: '120', height: 72, addons: new Set() };
 
   const configImage = $('#config-image');
   const previewReadout = $('#preview-readout');

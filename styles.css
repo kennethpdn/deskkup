@@ -715,7 +715,7 @@ p { margin: 0; }
 }
 .legend-opt { margin-left: 6px; letter-spacing: .08em; color: rgba(241, 237, 228, .32); }
 
-.finish-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.finish-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .finish-option {
   display: flex; align-items: center; gap: 9px; min-width: 0;
   padding: 7px 8px;
